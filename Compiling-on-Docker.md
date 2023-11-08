@@ -1,3 +1,5 @@
+Note that regardless of the operating system being run on, this Docker image will behave like a Linux build process by default, whereas it will create a Linux build by default, and like Linux, it can also build for other targets, such as Windows, if the correct build option is set.
+
 ## Copy baserom(s) for asset extraction
 
 For each version (jp/us/eu) that you want to build an executable for, put an existing ROM at
